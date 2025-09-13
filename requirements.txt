@@ -1,0 +1,10 @@
+pandas~=2.2.3
+matplotlib
+seaborn
+openpyxl
+
+plotly~=6.3.0
+pycountry~=24.6.1
+dash~=3.2.0
+prophet~=1.1.7
+scikit-learn~=1.7.2
